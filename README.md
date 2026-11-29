@@ -29,8 +29,10 @@
 
 **BUILD**
 `$ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release`
+
 `$  cmake --build build -j`
 
 **LANCER**
 `$ cd /bin/Release/Debug`
+
 `$ ./chess3D.exe`
