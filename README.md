@@ -25,14 +25,17 @@
  ## set up le projet 
 
 **CLONER**
+
 `$ git clone "https://github.com/eleaacrt/chess3D.git"`
 
 **BUILD**
+
 `$ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release`
 
 `$  cmake --build build -j`
 
 **LANCER**
+
 `$ cd /bin/Release/Debug`
 
 `$ ./chess3D.exe`
