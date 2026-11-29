@@ -2,6 +2,9 @@
     // Utilisez IntelliSense pour en savoir plus sur les attributs possibles.
     // Pointez pour afficher la description des attributs existants.
     // Pour plus d'informations, visitez : https://go.microsoft.com/fwlink/?linkid=830387
+    "cmake.generator": "Visual Studio 18 2026",
+    "cmake.platform": "ARM64",
+    "cmake.toolset": "host=ARM64",
     "version": "0.2.0",
     "configurations": []
 }

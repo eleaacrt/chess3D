@@ -9,7 +9,7 @@ namespace glmax {
 
 void Shader::load_shader(const std::string& vertexPath, const std::string& fragmentPath)
 {
-    std::string relativePath   = "../../shaders/";
+    std::string relativePath   = "shaders/";
     GLuint      vertexShader   = compile_shader(relativePath + vertexPath, GL_VERTEX_SHADER);
     GLuint      fragmentShader = compile_shader(relativePath + fragmentPath, GL_FRAGMENT_SHADER);
     m_programID                = glCreateProgram();

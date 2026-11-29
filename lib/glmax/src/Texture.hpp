@@ -1,7 +1,7 @@
 #pragma once
 #include <string>
 #include "Shader.hpp"
-#include "stb_image.h"
+// #include "stb_image.h"
 
 namespace glmax {
 

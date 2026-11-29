@@ -19,3 +19,18 @@
 ---
 
 <img width="1919" height="979" alt="image" src="https://github.com/user-attachments/assets/caf9a8fa-dde5-47be-9a55-60186a0c6792" />
+
+---
+
+ ## set up le projet 
+
+**CLONER**
+`$ git clone "https://github.com/eleaacrt/chess3D.git"`
+
+**BUILD**
+`$ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release`
+`$  cmake --build build -j`
+
+**LANCER**
+`$ cd /bin/Release/Debug`
+`$ ./chess3D.exe`

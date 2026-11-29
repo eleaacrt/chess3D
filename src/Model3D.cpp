@@ -1,4 +1,4 @@
-#include "Model3D.hpp"
+#include "headers/Model3D.hpp"
 #include <iostream>
 
 void Model3D::load_mesh(const std::string& path, const std::string& name)

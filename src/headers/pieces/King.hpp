@@ -1,7 +1,7 @@
 #pragma once
 
 #include "../Piece.hpp"
-#include "Model3D.hpp"
+// #include "Model3D.hpp"
 
 class King : public Piece {
 public:
